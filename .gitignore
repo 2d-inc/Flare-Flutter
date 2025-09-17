@@ -14,3 +14,6 @@ Generated.xcconfig
 /example/change_color/assets/change_color_example.flr
 
 flutter_export_environment.sh
+
+# FVM Version Cache
+.fvm/
